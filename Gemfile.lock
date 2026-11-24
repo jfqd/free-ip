@@ -77,7 +77,7 @@ DEPENDENCIES
   sinatra-activerecord
 
 RUBY VERSION
-   ruby 3.1.3p185
+  ruby 3.1.3p185
 
 BUNDLED WITH
-   2.7.2
+  4.1.0
